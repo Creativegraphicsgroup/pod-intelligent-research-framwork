@@ -1,0 +1,14 @@
+name: POD Intelligence Framework
+version: 0.2-foundation
+status: draft
+llm_agnostic: true
+data_source_agnostic: true
+default_knowledge_format: markdown
+principle: Knowledge before Data. Data before AI.
+core_dimensions:
+  - persona
+  - persona_detail
+  - buyer
+  - occasion
+  - emotion
+  - product

@@ -1,0 +1,8 @@
+knowledge_model:
+  format: markdown
+  package_types:
+    - persona
+    - buyer
+    - occasion
+    - emotion
+    - product
